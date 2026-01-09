@@ -7,10 +7,6 @@ from dotenv import load_dotenv
 from pathlib import Path
 from datetime import datetime
 
-id_proposition = 2358548
-id_voting = "2358548-89"
-description = "\"Aprovado pela Câmara na terça (9), texto prevê a redução de penas dos envolvidos na tentativa de golpe de Estado\" - CNN Brasil"
-
 # USE EXAMPLE
 # python script.py \
 #   --proposition-id 2358548 \
